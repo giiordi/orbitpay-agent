@@ -1,0 +1,27 @@
+{
+  "agent": "GBAVWLSB4IOIFPIPZM7YPLJTH7U6WRYSDLE5EFH7GJ4AG5SGAQSFOXNA",
+  "worker": "GAXQ72HXM7UTL54YBK24UMNJOIN5VQJBJKOAURYJ6LY7RN2HV7NHZQEC",
+  "payments": [
+    {
+      "task": "summarize-article",
+      "id": "t1",
+      "price_xlm": "1.5",
+      "tx": "f3502ec55b51d509e23155af8bfc4b4e0170b3ef30e8f4aa7100db51983b482e",
+      "verified": true
+    },
+    {
+      "task": "translate-id-en",
+      "id": "t2",
+      "price_xlm": "2.0",
+      "tx": "c69617837ed7e22ea24ad1c547617eba54cb4eb128b457db670d59a25b3a58f8",
+      "verified": true
+    },
+    {
+      "task": "label-image-batch",
+      "id": "t3",
+      "price_xlm": "0.75",
+      "tx": "7e995509559da95759643584247f263a01c7a2e6b44a7ccc7e59371d619d981a",
+      "verified": true
+    }
+  ]
+}
